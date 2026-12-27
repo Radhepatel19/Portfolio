@@ -1,0 +1,19 @@
+# Raw camera originals (use converted images/radhe-portrait.jpg instead)
+images/*.HEIC
+images/*.heic
+
+# Local environment & logs
+.env
+.env.*
+*.log
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Dependencies & build output (if added later)
+node_modules/
+dist/

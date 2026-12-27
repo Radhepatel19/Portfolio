@@ -4,283 +4,611 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Radhe Patel | Portfolio</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap"
-    rel="stylesheet">
-  <link rel="stylesheet" href="style.css" />
+  <title>Radhe Patel — Software Developer &amp; Full Stack Engineer</title>
+  <meta name="description"
+    content="Portfolio of Radhe Patel, a Software Developer & Full Stack Engineer pursuing MCA at SRIMCA, UTU. Building scalable web platforms, Flutter apps, and backend systems." />
+  <meta name="author" content="Radhe Patel" />
+  <meta name="theme-color" content="#070709" />
   <meta name="google-site-verification" content="sgTaeQEY2u3nMgTlO9IMvqnFuq3evymawAgldvTJKC0" />
+  <link rel="canonical" href="https://radhepatel.netlify.app/" />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://radhepatel.netlify.app/" />
+  <meta property="og:title" content="Radhe Patel — Software Developer & Full Stack Engineer" />
+  <meta property="og:description"
+    content="Building Digital Experiences Through Code. Focused on Full Stack Engineers practices, Flutter, React, Node.js, and PostgreSQL." />
+  <meta property="og:image" content="https://radhepatel.netlify.app/images/radhe-portrait.jpg" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Radhe Patel — Software Developer & Full Stack Engineer" />
+  <meta name="twitter:description"
+    content="Building Digital Experiences Through Code. Portfolio of Radhe Patel." />
+  <meta name="twitter:image" content="https://radhepatel.netlify.app/images/radhe-portrait.jpg" />
+
+  <!-- Minimal Geometric SVG Favicon -->
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230c0c10' stroke='%232e2e3a' stroke-width='2'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' fill='%23f4f4f6' font-family='monospace' font-size='26' font-weight='700'%3ERP%3C/text%3E%3C/svg%3E" />
+
+  <!-- Modern Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet" />
+
+  <!-- Modular Stylesheets -->
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/sections.css" />
+
+  <!-- Structured Data (SEO) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Radhe Patel",
+      "url": "https://radhepatel.netlify.app/",
+      "image": "https://radhepatel.netlify.app/images/radhe-portrait.jpg",
+      "email": "mailto:radhepatel485@gmail.com",
+      "jobTitle": "Software Developer & Full Stack Engineer",
+      "alumniOf": [
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "SRIMCA, Uka Tarsadia University"
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "SDJ International College, VNSGU"
+        }
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Surat",
+        "addressRegion": "Gujarat",
+        "addressCountry": "IN"
+      },
+      "sameAs": [
+        "https://github.com/Radhepatel19"
+      ]
+    }
+  </script>
 </head>
 
 <body>
-  <!-- Header with menu -->
-  <header>
-    <div class="logo">Radhe Patel</div>
-    <div class="menu-toggle" id="menu-toggle">&#9776;</div>
-    <nav class="nav" id="nav-menu">
-      <a href="#about" class="nav-link">About</a>
-      <a href="#skills" class="nav-link">Skills</a>
-      <a href="#certificate" class="nav-link">Certificates</a>
-      <a href="#education" class="nav-link">Education</a>
-      <a href="#projects" class="nav-link">Projects</a>
-      <a href="#contact" class="nav-link">Contact</a>
-    </nav>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Subtle Architectural Background -->
+  <div class="page-backdrop" aria-hidden="true">
+    <div class="backdrop-grid"></div>
+    <div class="backdrop-glow"></div>
+  </div>
+
+  <!-- Sticky Glass Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="Radhe Patel — Back to top">
+        <span class="brand-mark" aria-hidden="true">RP</span>
+        <span>Radhe Patel</span>
+      </a>
+
+      <nav class="desktop-nav" id="desktop-nav" aria-label="Primary navigation">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#journey" class="nav-link">Journey</a>
+        <a href="#certifications" class="nav-link">Certifications</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="cmd-trigger" id="cmd-trigger" aria-label="Open quick navigation palette">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <path d="m21 21-4.3-4.3"></path>
+          </svg>
+          <span>Jump to</span>
+          <kbd>Ctrl K</kbd>
+        </button>
+
+        <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle navigation menu"
+          aria-expanded="false" aria-controls="mobile-drawer">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 7h16"></path>
+            <path d="M4 12h16"></path>
+            <path d="M4 17h16"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
   </header>
 
-  <script src="script.js"></script>
-  <!-- Welcome Section -->
-  <section id="home" class="welcome">
-    <div class="profile-container">
-      <img src="images/radhe.png" alt="Radhe Patel" class="profile-pic">
-      <div class="greeting-tag">Hi! 👋</div>
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <nav aria-label="Mobile navigation">
+      <ul class="mobile-nav-list" id="mobile-nav-list"></ul>
+    </nav>
+    <div class="mobile-drawer-footer">
+      <a href="#contact" class="btn btn-primary">Let's Connect</a>
+      <a href="https://github.com/Radhepatel19" target="_blank" rel="noopener noreferrer"
+        class="btn btn-secondary">GitHub Profile</a>
     </div>
-    <h1 class="animate">Welcome to My Portfolio</h1>
-    <p class="animate subtitle">Aspiring Software Developer | BCA Graduate | MCA Student</p>
-    <p class="animate intro-text">
-      I'm Radhe Patel, a passionate Android and Flutter developer with experience in full-stack mobile apps. I
-      specialize in crafting clean UIs, smooth user experiences, and scalable backends.
-    </p>
-    <div class="hero-buttons">
-      <a href="#projects" class="hero-btn">View Projects</a>
-      <a href="#contact" class="hero-btn">Contact Me</a>
-    </div>
-    <div class="scroll-down-btn">
-      <a href="#about">
-        <img src="images/move.png" alt="Scroll down" style="width: 100%; height: 100%;">
-      </a>
-    </div>
-  </section>
+  </div>
 
-  <!-- About Section -->
-  <section id="about">
-    <h2>About Me</h2>
-    <div class="about-container">
-      <div class="about-image">
-        <img src="images/radhe.png" alt="Radhe Patel">
-      </div>
-      <div class="about-box" style="flex: 2; min-width: 300px;">
-        <h3>Personal Profile</h3>
-        <p>
-          I’m an aspiring software developer with a strong passion for building innovative and user-friendly digital
-          solutions. I hold a Bachelor’s degree in Computer Applications (BCA) from SDJ International college, vesu and
-          am
-          currently pursuing my Master’s in Computer Applications (MCA) at Uka Tarsadia University.
-        </p>
-        <br>
-        <p>
-          With a solid foundation in programming and interest in mobile, I enjoy turning ideas into real-world
-          applications. I'm particularly enthusiastic about technologies like Android, Flutter. I'm always eager to
-          learn,
-          explore new technologies, and collaborate on meaningful projects that make a difference.
-        </p>
-      </div>
-    </div>
-  </section>
-  <!-- Skills Section -->
-  <section id="skills" class="skills-section">
-    <h2>My Skills</h2>
-    <div class="skills-grid">
-      <div class="skill-card">
-        <h3>Main Development Skills</h3>
-        <p><img class="skill-logo" src="https://img.icons8.com/color/48/android-studio--v3.png" alt="Android Studio" />
-          <span class="skill-name">Android Studio</span>
-        </p>
-        <p><img class="skill-logo" src="https://img.icons8.com/color/48/java-coffee-cup-logo--v1.png" alt="Java" />
-          <span class="skill-name">Java</span>
-        </p>
-        <p><img class="skill-logo" src="https://img.icons8.com/color/48/kotlin.png" alt="Kotlin" />
-          <span class="skill-name">Kotlin</span>
-        </p>
-        <p><img class="skill-logo" src="https://img.icons8.com/color/48/flutter.png" alt="Flutter" />
-          <span class="skill-name">Flutter</span>
-        </p>
-      </div>
+  <main id="main-content">
+    <!-- 1. Hero Section -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content reveal is-visible">
+          <div class="status-pill" aria-label="Availability status">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Available for opportunities</span>
+          </div>
 
-      <div class="skill-card">
-        <h3>Database Management</h3>
-        <p><img class="skill-logo" src="https://img.icons8.com/fluency/48/mysql-logo.png" alt="MySQL" />
-          <span class="skill-name">MySQL</span>
-        </p>
-        <p><img class="skill-logo" src="https://img.icons8.com/color/48/firebase.png" alt="Firebase" />
-          <span class="skill-name">Firebase</span>
-        </p>
-        <p><img class="skill-logo" src="https://img.icons8.com/color/48/mongodb.png" alt="MongoDB" />
-          <span class="skill-name">MongoDB</span>
-        </p>
-      </div>
+          <p class="hero-intro">Hi, I'm <strong>Radhe Patel</strong>.</p>
 
-      <div class="skill-card">
-        <h3>Other Skills</h3>
-        <p><img class="skill-logo" src="https://img.icons8.com/color/48/html-5--v1.png" alt="HTML" />
-          <span class="skill-name">HTML</span>
-        </p>
-        <p><img class="skill-logo" src="https://img.icons8.com/color/48/css3.png" alt="CSS" />
-          <span class="skill-name">CSS</span>
-        </p>
-      </div>
-    </div>
-  </section>
-  <section id="certificate" class="certificate-section">
-    <h2>Certificates</h2>
-    <div class="certificate-grid">
-      <div class="certificate-card">
-        <img src="images/c_image1.jpg" alt="Logic devlopment and query building" />
-        <h4>Logic devlopment and query building</h4>
-        <p>from <strong>VNSGU</strong></p>
-        </p>
-      </div>
-      <div class="certificate-card">
-        <img src="images/c_image2.jpeg" alt="Distributed version control using git" />
-        <h4>Distributed version control using git</h4>
-        <p>from <strong>VNSGU</strong></p>
-        </p>
-      </div>
-      <div class="certificate-card">
-        <img src="images/c_image3.jpeg" alt="Technical analysis for trading" />
-        <h4>Technical analysis for trading</h4>
-        <p>from <strong>VNSGU</strong></p>
-        </p>
-      </div>
-      <div class="certificate-card">
-        <img src="images/c_image4.jpg" alt="Generative Ai" />
-        <h4>Generative Ai</h4>
-        <p>from <strong>VNSGU</strong></p>
-        </p>
-      </div>
-      <div class="certificate-card">
-        <img src="images/c_image5.png" alt="Fundamentals of Laravel Framework" />
-        <h4>Fundamentals of Laravel Framework</h4>
-        <p>from <strong>VNSGU</strong></p>
-        </p>
-      </div>
-      <div class="certificate-card">
-        <img src="images/c_image6.png" alt="Excel beyond basic" />
-        <h4>Excel beyond basic</h4>
-        <p>from <strong>VNSGU</strong></p>
-        </p>
-      </div>
-    </div>
-  </section>
+          <h1 class="hero-title">Building Digital Experiences Through Code.</h1>
 
-  <section id="projects" class="projects-section">
-    <h2>My Projects</h2>
+          <p class="hero-description">
+            Software Developer focused on Flutter, modern web platforms, and the end-to-end craft of
+            Full Stack Engineers — turning practical ideas into fast, reliable digital products.
+          </p>
 
-    <div class="projects-grid">
-      <!-- Book Summary Project -->
-      <div class="project-card">
-        <img src="images/image1.jpg" alt="Book Summary App" class="project-image" />
-        <div class="project-content">
-          <h3>Book Summary App</h3>
-          <p>This Android app allows users to explore, favorite, and listen to summaries of books in audio format. It’s
-            built using Firebase, Java.</p>
-          <a href="https://github.com/Radhepatel19/Book-Summary.git" class="github-button" target="_blank">View App
-            Images</a>
+          <div class="hero-cta-row">
+            <a href="#projects" class="btn btn-primary">
+              <span>Explore My Work</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <span>Let's Connect</span>
+            </a>
+          </div>
+
+          <div class="hero-socials" aria-label="Social links">
+            <span class="hero-socials-label">Connect</span>
+            <a href="https://github.com/Radhepatel19" target="_blank" rel="noopener noreferrer" class="icon-btn"
+              aria-label="GitHub profile" title="GitHub">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <path
+                  d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" />
+                <path d="M9 18c-4.51 2-5-2-7-2" />
+              </svg>
+            </a>
+            <a href="#contact" data-linkedin-link class="icon-btn" aria-label="LinkedIn profile" title="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                <rect width="4" height="12" x="2" y="9" />
+                <circle cx="4" cy="4" r="2" />
+              </svg>
+            </a>
+            <a href="mailto:radhepatel485@gmail.com" class="icon-btn" aria-label="Send email to Radhe Patel"
+              title="Email">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <rect width="20" height="16" x="2" y="4" rx="2" />
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Stylish Floating Code Window / Interactive Terminal -->
+        <div class="hero-visual reveal is-visible" style="--reveal-delay: 120ms">
+          <div class="dev-window" id="hero-dev-window" aria-label="Interactive developer code window and terminal">
+            <div class="window-panel is-active">
+              <pre class="code-view">export const developer = {
+  name: "Radhe Patel",
+  craft: "Full Stack Engineers",
+  stack: ["Flutter", "React", "Node.js", "PostgreSQL"],
+  available: true
+};</pre>
+            </div>
+          </div>
         </div>
       </div>
+    </section>
 
-      <!-- PitchNest Project -->
-      <div class="project-card">
-        <img src="images/image2.jpeg" alt="PitchNest App" class="project-image" />
-        <div class="project-content">
-          <h3>PitchNest App</h3>
-          <p>PitchNest is a platform for sharing startup ideas. Users can post, like, comment, chat, and explore
-            trending business categories. Built using Firebase, Java and Cloudinary.</p>
-          <a href="https://github.com/Radhepatel19/PitchNest.git" class="github-button" target="_blank">View App
-            Images</a>
+    <!-- 2. About Me -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">01 · About Me</p>
+          <h2 class="section-title">Practical engineering with a focus on clarity.</h2>
+        </div>
+
+        <div class="about-grid">
+          <figure class="about-portrait-card reveal">
+            <div class="about-portrait-wrap">
+              <img src="images/radhe-portrait.jpg" width="960" height="1280" loading="lazy"
+                alt="Radhe Patel at Uka Tarsadia University" />
+            </div>
+            <figcaption class="about-portrait-caption">
+              <span>Surat, Gujarat</span>
+              <span class="mono">SRIMCA · UTU</span>
+            </figcaption>
+          </figure>
+
+          <div class="about-editorial reveal" style="--reveal-delay: 80ms">
+            <p class="about-lead">
+              I care about clean architecture, thoughtful interfaces, and software that solves everyday problems
+              reliably.
+            </p>
+            <div class="about-copy">
+              <p>
+                I'm a BCA graduate from SDJ International College (VNSGU) and currently pursuing my MCA at SRIMCA,
+                Uka Tarsadia University. My journey started with curiosity about how digital tools work behind the
+                scenes and evolved into a strong focus on building end-to-end applications.
+              </p>
+              <p>
+                I specialize in Full Stack Engineers practices, Kotlin, Flutter, and modern web technologies —
+                combining clean frontend experiences with structured REST APIs and relational databases. Whether
+                architecting a civic management platform or a property discovery app, I focus on maintainability,
+                clarity, and real-world utility.
+              </p>
+            </div>
+
+            <div class="about-stats">
+              <div class="stat-item">
+                <span class="stat-value">MCA</span>
+                <span class="stat-label">SRIMCA, UTU (Pursuing)</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-value">BCA</span>
+                <span class="stat-label">SDJ Int'l College, VNSGU</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-value">6+</span>
+                <span class="stat-label">VNSGU Certifications</span>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
-    </div>
-  </section>
-  <!-- Education Section -->
-  <section id="education">
-    <h2>Education</h2>
+    </section>
 
-    <div class="education-grid">
-      <div class="education-item">
-        <h3>MCA - Master’s in Computer Applications</h3>
-        <p class="edu-sub">Uka Tarsadia University</p>
-        <p>Currently pursuing MCA with a deep passion for the software field, aiming to master advanced development
-          tools and technologies.</p>
-      </div>
-
-      <div class="education-item">
-        <h3>BCA - Bachelor in Computer Applications</h3>
-        <p class="edu-sub">SDJ International College (2022–2025)</p>
-        <p>Graduated with a strong foundation in programming, software development, and database management.</p>
-      </div>
-
-      <div class="education-item">
-        <h3>H.S.C</h3>
-        <p class="edu-sub">Navsarjan Vidhyalaya (2021–2022)</p>
-        <p>Completed 10+2 in Commerce stream under Gujarat Board.</p>
-      </div>
-
-      <div class="education-item">
-        <h3>S.S.C</h3>
-        <p class="edu-sub">Navsarjan Vidhyalaya (2020–2021)</p>
-        <p>Completed Class 10 under Gujarat Board.</p>
-      </div>
-    </div>
-  </section>
-  <section id="contact" class="contact-section">
-    <h2>Contact Me</h2>
-
-    <div class="contact-grid">
-      <div class="contact-card">
-        <div class="icon-box">
-          <img src="https://img.icons8.com/color/48/gmail-new.png" alt="email icon" />
+    <!-- 3. Technical Skills -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">02 · Technical Skills</p>
+          <h2 class="section-title">Tools &amp; technologies across the stack.</h2>
+          <p class="section-description">
+            Focused on reliable cross-platform interfaces, clean web frontends, structured backend APIs, and
+            dependable data layers.
+          </p>
         </div>
-        <p class="label">EMAIL</p>
-        <p class="emailinfo">radhepatel485@gmail.com</p>
-      </div>
 
-      <div class="contact-card">
-        <div class="icon-box">
-          <img src="https://img.icons8.com/color/48/phone.png" alt="phone icon" />
+        <div class="skills-grid" id="skills-grid">
+          <noscript>
+            <p>Mobile Development: Full Stack Engineers, Kotlin, Java, Flutter, Dart. Frontend: HTML, CSS, JavaScript, React. Backend: Node.js, Express.js, REST APIs, ASP.NET Core. Database &amp; Tools: PostgreSQL, MongoDB, Firebase, Git, GitHub, VS Code.</p>
+          </noscript>
         </div>
-        <p class="label">PHONE</p>
-        <p class="info">+91 6353648316</p>
       </div>
+    </section>
 
-      <div class="contact-card">
-        <div class="icon-box">
-          <img src="https://img.icons8.com/color/48/marker--v1.png" alt="location icon" />
+    <!-- 4. Featured Projects -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">03 · Featured Projects</p>
+          <h2 class="section-title">Selected work built for real-world use.</h2>
+          <p class="section-description">
+            Explore interactive interface previews below or inspect each project's system architecture and module
+            breakdown.
+          </p>
         </div>
-        <p class="label">LOCATION</p>
-        <p class="info">Surat, Gujarat</p>
-      </div>
 
-      <div class="contact-card">
-        <div class="icon-box">
-          <img src="https://img.icons8.com/color/48/whatsapp--v1.png" alt="whatsapp icon" />
+        <div class="projects-stack" id="projects-stack">
+          <noscript>
+            <p>SDGVS – Smart Digital Gramin Vikas System (Flutter, MERN, REST API, PostgreSQL, Cloudinary). RoofScout – Real Estate Application (Flutter, Node.js, Express.js, PostgreSQL).</p>
+          </noscript>
         </div>
-        <p class="label">WHATSAPP</p>
-        <a class="info link" href="https://wa.me/916353648316" target="_blank">Message Me</a>
       </div>
-    </div>
-  </section>
+    </section>
 
+    <!-- 5. Experience & Education -->
+    <section id="journey" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">04 · Experience &amp; Education</p>
+          <h2 class="section-title">Academic foundation &amp; engineering journey.</h2>
+          <p class="section-description">
+            A structured timeline of my formal education and hands-on development craft.
+          </p>
+        </div>
 
+        <ol class="timeline" id="experience-timeline">
+          <noscript>
+            <li>MCA – SRIMCA, UTU (Currently Pursuing)</li>
+            <li>BCA – SDJ International College, VNSGU (2022–2025)</li>
+            <li>Full Stack Engineers – Professional Development Journey</li>
+          </noscript>
+        </ol>
+      </div>
+    </section>
 
-  <!-- Footer Section -->
-  <footer class="footer">
-    <div class="footer-container">
+    <!-- 6. Certifications & Achievements -->
+    <section id="certifications" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">05 · Certifications &amp; Achievements</p>
+          <h2 class="section-title">Continuous learning &amp; credentials.</h2>
+          <p class="section-description">
+            Verified coursework spanning version control, AI, databases, web frameworks, and analytical thinking.
+          </p>
+        </div>
+
+        <div class="certs-grid" id="certs-grid">
+          <noscript>
+            <p>Git, Generative AI, Technical Analysis for Trading, Excel Beyond Basics, Logic Development &amp; Query Building, Fundamentals of Laravel Framework.</p>
+          </noscript>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Contact Section -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">06 · Contact</p>
+          <h2 class="section-title">Have an Idea? Let's Build Something Great.</h2>
+          <p class="section-description">
+            Open to collaborating on full-stack products, Flutter applications, and software development
+            opportunities.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Direct Contact Channels -->
+          <div class="contact-channels reveal">
+            <div class="spotlight-card channel-card">
+              <div class="channel-left">
+                <div class="channel-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <rect width="20" height="16" x="2" y="4" rx="2" />
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                  </svg>
+                </div>
+                <div>
+                  <p class="channel-label">Email</p>
+                  <p class="channel-value">radhepatel485@gmail.com</p>
+                </div>
+              </div>
+              <div class="channel-actions">
+                <button type="button" class="icon-btn" data-copy-email aria-label="Copy email address" title="Copy">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                    stroke-linejoin="round" aria-hidden="true">
+                    <rect width="14" height="14" x="8" y="8" rx="2" />
+                    <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+                  </svg>
+                </button>
+                <a href="mailto:radhepatel485@gmail.com" class="icon-btn" aria-label="Open email client"
+                  title="Send Email">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                    stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17 17 7" />
+                    <path d="M7 7h10v10" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+
+            <a href="https://github.com/Radhepatel19" target="_blank" rel="noopener noreferrer"
+              class="spotlight-card channel-card">
+              <div class="channel-left">
+                <div class="channel-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <path
+                      d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" />
+                    <path d="M9 18c-4.51 2-5-2-7-2" />
+                  </svg>
+                </div>
+                <div>
+                  <p class="channel-label">GitHub</p>
+                  <p class="channel-value">github.com/Radhepatel19</p>
+                </div>
+              </div>
+              <span class="icon-btn" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M7 17 17 7" />
+                  <path d="M7 7h10v10" />
+                </svg>
+              </span>
+            </a>
+
+            <a href="#contact" data-linkedin-link class="spotlight-card channel-card">
+              <div class="channel-left">
+                <div class="channel-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                    <rect width="4" height="12" x="2" y="9" />
+                    <circle cx="4" cy="4" r="2" />
+                  </svg>
+                </div>
+                <div>
+                  <p class="channel-label">LinkedIn</p>
+                  <p class="channel-value">Connect on LinkedIn</p>
+                </div>
+              </div>
+              <span class="icon-btn" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M7 17 17 7" />
+                  <path d="M7 7h10v10" />
+                </svg>
+              </span>
+            </a>
+
+            <div class="contact-note">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+              <span>Based in Surat, Gujarat, India · Available for remote &amp; on-site collaboration.</span>
+            </div>
+          </div>
+
+          <!-- Validated Contact Form (Netlify-ready) -->
+          <div class="spotlight-card contact-form-card reveal" style="--reveal-delay: 80ms">
+            <form id="contact-form" class="contact-form" name="contact" method="POST" data-netlify="true"
+              netlify-honeypot="bot-field" novalidate>
+              <input type="hidden" name="form-name" value="contact" />
+              <div class="hp-field" aria-hidden="true">
+                <label>Do not fill this out: <input name="bot-field" tabindex="-1" autocomplete="off" /></label>
+              </div>
+
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="contact-name" class="form-label">Name</label>
+                  <input id="contact-name" name="name" type="text" class="form-input" placeholder="Your name"
+                    autocomplete="name" required aria-describedby="error-name" />
+                  <span id="error-name" class="form-error" role="alert"></span>
+                </div>
+
+                <div class="form-field">
+                  <label for="contact-email" class="form-label">Email</label>
+                  <input id="contact-email" name="email" type="email" class="form-input" placeholder="you@example.com"
+                    autocomplete="email" required aria-describedby="error-email" />
+                  <span id="error-email" class="form-error" role="alert"></span>
+                </div>
+              </div>
+
+              <div class="form-field">
+                <label for="contact-subject" class="form-label">Subject <span
+                    style="color:var(--text-muted); font-weight:400;">(optional)</span></label>
+                <input id="contact-subject" name="subject" type="text" class="form-input"
+                  placeholder="Project idea, role, or collaboration" aria-describedby="error-subject" />
+                <span id="error-subject" class="form-error" role="alert"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="contact-message" class="form-label">Message</label>
+                <textarea id="contact-message" name="message" class="form-textarea"
+                  placeholder="Tell me a bit about what you'd like to build..." required
+                  aria-describedby="error-message"></textarea>
+                <span id="error-message" class="form-error" role="alert"></span>
+              </div>
+
+              <div id="form-status" class="form-status" role="status" aria-live="polite"></div>
+
+              <div class="contact-submit-row" style="display:flex; align-items:center; justify-content:space-between; gap:1rem; flex-wrap:wrap;">
+                <button type="submit" class="btn btn-primary" id="contact-submit-btn">
+                  <span data-btn-label>Send Message</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                    stroke-linejoin="round" aria-hidden="true">
+                    <path d="m22 2-7 20-4-9-9-4Z" />
+                    <path d="M22 2 11 13" />
+                  </svg>
+                </button>
+                <span style="font-size:0.78rem; color:var(--text-muted);">
+                  Replies go to your email directly.
+                </span>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 8. Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
       <div class="footer-left">
-        <div class="footer-brand" style="display: flex; align-items: center; gap: 1rem; margin-bottom: 0.5rem;">
-          <img src="images/radhe.png" alt="Radhe" class="profile-small">
-          <h3>Radhe Patel</h3>
-        </div>
-        <p>Software Developer | BCA Graduate | MCA Student</p>
+        <a href="#home" class="brand">
+          <span class="brand-mark" aria-hidden="true">RP</span>
+          <span>Radhe Patel</span>
+        </a>
+        <span class="footer-divider" aria-hidden="true"></span>
+        <p class="footer-meta">&copy; 2026 Radhe Patel. All rights reserved.</p>
       </div>
+
       <div class="footer-right">
-        <p>© 2025 Radhe Patel</p>
-        <p>Designed with <span>Cobalt Noir</span></p>
+        <a href="https://github.com/Radhepatel19" target="_blank" rel="noopener noreferrer" class="icon-btn"
+          aria-label="GitHub profile" title="GitHub">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+            stroke-linejoin="round" aria-hidden="true">
+            <path
+              d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" />
+            <path d="M9 18c-4.51 2-5-2-7-2" />
+          </svg>
+        </a>
+        <a href="#contact" data-linkedin-link class="icon-btn" aria-label="LinkedIn profile" title="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+            stroke-linejoin="round" aria-hidden="true">
+            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+            <rect width="4" height="12" x="2" y="9" />
+            <circle cx="4" cy="4" r="2" />
+          </svg>
+        </a>
+        <a href="mailto:radhepatel485@gmail.com" class="icon-btn" aria-label="Email Radhe Patel" title="Email">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+            stroke-linejoin="round" aria-hidden="true">
+            <rect width="20" height="16" x="2" y="4" rx="2" />
+            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+          </svg>
+        </a>
+        <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m18 15-6-6-6 6" />
+          </svg>
+          <span>Top</span>
+        </button>
       </div>
     </div>
   </footer>
 
+  <!-- Project Architecture Modal -->
+  <div class="modal-backdrop" id="project-modal" role="dialog" aria-modal="true"
+    aria-labelledby="modal-project-title" aria-hidden="true">
+    <div class="modal-dialog"></div>
+  </div>
+
+  <!-- Quick-Jump Command Palette (Ctrl/Cmd + K) -->
+  <div class="modal-backdrop" id="cmd-modal" role="dialog" aria-modal="true" aria-label="Quick navigation"
+    aria-hidden="true">
+    <div class="modal-dialog cmd-dialog">
+      <div class="cmd-input-wrap">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+          stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="8" />
+          <path d="m21 21-4.3-4.3" />
+        </svg>
+        <input id="cmd-input" class="cmd-input" type="text" placeholder="Jump to a section or action..."
+          aria-label="Filter navigation commands" autocomplete="off" />
+        <kbd class="tag">Esc</kbd>
+      </div>
+      <div class="cmd-list" id="cmd-list"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Region -->
+  <div class="toast-container" id="toast-container" aria-live="polite"></div>
+
+  <!-- Modular Scripts (Ordered for file://, local server, and static CDN compatibility) -->
+  <script src="js/profile-data.js" defer></script>
+  <script src="js/icons.js" defer></script>
+  <script src="js/terminal.js" defer></script>
+  <script src="js/previews.js" defer></script>
+  <script src="js/contact.js" defer></script>
+  <script src="js/app.js" defer></script>
 </body>
 
 </html>

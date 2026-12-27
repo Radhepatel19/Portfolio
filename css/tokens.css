@@ -1,0 +1,95 @@
+/* ==========================================================================
+   Design Tokens — Obsidian Linear/Vercel-Inspired Aesthetic
+   ========================================================================== */
+
+:root {
+  /* Surface Hierarchy */
+  --bg-base: #070709;
+  --bg-elevated: #0c0c10;
+  --bg-surface: #111116;
+  --bg-surface-hover: #16161d;
+  --bg-glass: rgba(10, 10, 14, 0.72);
+  --bg-code: #0b0b0f;
+
+  /* Hairline Borders */
+  --border-subtle: rgba(255, 255, 255, 0.065);
+  --border-default: rgba(255, 255, 255, 0.11);
+  --border-strong: rgba(255, 255, 255, 0.19);
+
+  /* Typography Colors (WCAG AA+ contrast on dark surfaces) */
+  --text-primary: #f4f4f6;
+  --text-secondary: #a8a8b3;
+  --text-muted: #8b8b96;
+  --text-inverse: #070709;
+
+  /* Restrained Accent System (Cool Cobalt Ice) */
+  --accent: #60a5fa;
+  --accent-strong: #93c5fd;
+  --accent-soft: rgba(96, 165, 250, 0.09);
+  --accent-border: rgba(96, 165, 250, 0.28);
+  --accent-glow: rgba(96, 165, 250, 0.14);
+
+  /* Semantic Status Colors */
+  --status-ok: #34d399;
+  --status-ok-soft: rgba(52, 211, 153, 0.1);
+  --status-ok-border: rgba(52, 211, 153, 0.26);
+  --status-warn: #fbbf24;
+  --status-warn-soft: rgba(251, 191, 36, 0.1);
+  --status-err: #f87171;
+  --status-err-soft: rgba(248, 113, 113, 0.1);
+  --status-err-border: rgba(248, 113, 113, 0.3);
+
+  /* Syntax Highlighting */
+  --syn-key: #93c5fd;
+  --syn-str: #86efac;
+  --syn-bool: #fcd34d;
+  --syn-kw: #c4b5fd;
+  --syn-punct: #71717a;
+  --syn-comment: #828594;
+
+  /* Font Families */
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Fluid Type Scale */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-section: clamp(1.9rem, 3.6vw, 2.75rem);
+  --text-hero: clamp(2.45rem, 5.2vw, 4.15rem);
+
+  /* Spacing & Sizing */
+  --container-max: 1160px;
+  --header-height: 68px;
+  --section-py: clamp(4.75rem, 9vw, 7.5rem);
+
+  /* Radii */
+  --radius-xs: 6px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --radius-full: 9999px;
+
+  /* Elevation */
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 12px 32px -8px rgba(0, 0, 0, 0.55);
+  --shadow-lg: 0 28px 64px -16px rgba(0, 0, 0, 0.75);
+  --shadow-inset: inset 0 1px 0 0 rgba(255, 255, 255, 0.06);
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 160ms;
+  --duration-base: 260ms;
+  --duration-slow: 600ms;
+
+  /* Z-Index Scale */
+  --z-base: 1;
+  --z-header: 50;
+  --z-drawer: 60;
+  --z-modal: 80;
+  --z-toast: 100;
+}
